@@ -1,0 +1,1 @@
+The image used in the backdrop of the app is from: https://www.paes.com/resources/school-supply-lists/
